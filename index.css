@@ -1,0 +1,115 @@
+
+body {
+margin: 0;
+padding: 0;
+} 
+
+
+
+.text{
+  font-family:Arial,sans-serif ;
+  color: aqua;
+  font-size: 60px;
+  margin-top: 100px;
+  
+}
+
+.now{
+  color: gray;
+  font-size: 20px;
+  margin-left: 260px;
+  margin-top: 20px;
+}
+
+.start{
+  margin-top: 30px;
+  background-color: aqua;
+  margin-left: 450px;
+  height: 45px;
+  width: 125px;
+  border-radius: 7px;
+}
+
+.tab1{
+  color: aliceblue;
+  margin-top: 100px;
+  font-size: 25px;
+  
+  width: 300px;
+  height: 100px;
+  border-radius: 8px;
+}
+
+
+.osn{
+  font-size: 15px;
+  justify-content: center;
+}
+
+
+
+.fonandtext{
+   background-image: url('/image/35e2f04180afc80c35a78746a51538a2.jpg') ;
+  width: 1699px;
+  height: 940px;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  margin-bottom: 0px;
+ text-decoration: none;
+  border-style: none;
+  outline: none;
+  background-position: 0 px;
+  position: absolute;
+  background-repeat:repeat-x;
+    background-attachment:fixed;
+}
+
+.tab1{
+  margin-left:200px;
+  background-color: #00BFFF;
+  text-align: center;
+  justify-content: center;
+ 
+  
+}
+
+
+
+.tab2{
+  margin-top: -100px;
+  margin-left: 700px;
+  font-size: 25px;
+   width: 300px;
+  height: 100px;
+  border-radius: 8px;
+ background-color: #8A2BE2;
+ text-align: center;
+  justify-content: center;
+ color: white;
+
+}
+.tab3{
+  margin-top:100px;
+  margin-left: 200px;
+  font-size: 25px;
+   width: 300px;
+  height: 100px;
+  border-radius: 8px;
+ background-color: #FFFF00;
+ text-align: center;
+  justify-content: center;
+ color: #000000;
+}
+.tab4{
+  margin-top: -100px;
+  margin-left: 700px;
+  font-size: 25px;
+   width: 300px;
+  height: 100px;
+  border-radius: 8px;
+ background-color: #00BFFF;
+ text-align: center;
+  justify-content: center;
+ color: white;
+}
